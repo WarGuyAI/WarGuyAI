@@ -1,112 +1,129 @@
 <div align="center">
 
-# Ahmad Shah Mohibi
+# Ahmad Shah Mohibi · WarGuyAI
 
-### AI adoption · Agentic automation · Global strategy
+### AI Solutions Builder & Technology Transformation Leader
 
-**I learned technology by taking things apart.**
-Today I build AI agents and automation that run real organizations, and I help leaders adopt AI in a way their teams can actually use.
+**Agentic AI · Enterprise automation · Data engineering · Global strategy**
 
-Founder, [Rise to Peace](https://www.risetopeace.org) · Author of *WarGuy* · Former U.S. military and civilian advisor · Washington, D.C., USA
+I learned technology by taking things apart. Today I build practical AI-assisted systems, connect tools and information, and help teams adopt technology with clear goals and human accountability.
 
-<br>
+Founder of [Rise to Peace](https://www.risetopeace.org/) · Author of *WarGuy* · Washington, D.C.
 
-[![Website](https://img.shields.io/badge/Website-ahmadshahmohibi.com-111827?style=for-the-badge)](https://www.ahmadshahmohibi.com)
-[![Rise to Peace](https://img.shields.io/badge/Rise%20to%20Peace-risetopeace.org-0B6E4F?style=for-the-badge)](https://www.risetopeace.org)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-WarGuy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/WarGuy/)
-[![X](https://img.shields.io/badge/X-@WarGuy__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/WarGuy_)
-[![YouTube](https://img.shields.io/badge/YouTube-WarGuy%20Podcast-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@WarGuypodcast)
-[![Book](https://img.shields.io/badge/Book-WarGuy-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://www.amazon.com/WarGuy-Story-Afghan-Built-America-ebook/dp/B0GCXG85BY)
-
-[shah@ahmadshahmohibi.com](mailto:shah@ahmadshahmohibi.com)
+[![GitHub](https://img.shields.io/badge/GitHub-WarGuyAI-181717?style=flat-square&logo=github)](https://github.com/WarGuyAI)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-WarGuyAI-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/WarGuyAI)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-WarGuy-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/WarGuy/)
+[![Website](https://img.shields.io/badge/Executive%20portfolio-Website-34495E?style=flat-square)](https://www.ahmadshahmohibi.com/)
+[![Rise to Peace](https://img.shields.io/badge/Rise%20to%20Peace-Nonprofit-0B6E4F?style=flat-square)](https://www.risetopeace.org/)
 
 </div>
 
----
+## What I bring
 
-## At a glance
+My work sits at the intersection of technology, organizational leadership and complex international operations. I have experience in public service, commercial advisory work and nonprofit leadership. I focus on translating real business requirements into useful applications, measurable improvements and sustainable workflows.
 
-| | |
+| Focus | What I work on |
 |---|---|
-| **20 years** | in U.S. government, business and nonprofit work |
-| **700+** | people from 46 countries in the nonprofit I founded |
-| **20,000+** | records in the global security database I built |
-| **5** | languages: English, Dari, Persian, Pashto and Arabic |
+| **AI strategy & transformation** | AI adoption, business cases, requirements discovery, executive demonstrations, governance and change management |
+| **Agentic engineering** | MCP, LLM integration, tool calling, multi-agent orchestration, local models and scheduled workflows |
+| **Enterprise systems** | CRM, knowledge management, procurement, human capital, client intake and cross-platform automation |
+| **Data & intelligence** | Data pipelines, validation, analytics, research, dashboards and decision support |
+| **Leadership & growth** | Global teams, strategic partnerships, business development, program operations and organizational modernization |
 
----
+## Public work
 
-## Selected projects
+Start here for code and practical examples.
 
-### Shah OS: agentic applications for real businesses
-MCP connectors, WordPress plugins, scheduled agents and dashboards that connect **Claude** and **ChatGPT** to business systems. Several assistants share one work queue and memory, each with a role, a task list and a handoff. Anything involving money, legal matters, hiring or public statements stops for human approval, and API costs are capped. Validated with **128 end-to-end test scenarios** and built for 24/7 workflows.
-`Claude` `OpenAI` `MCP` `Python` `PHP / WordPress` `Scheduled agents`
-[See the live demo](https://www.ahmadshahmohibi.com/desk/)
+| Project | What you can inspect | Status |
+|---|---|---|
+| [Shah OS Framework](https://github.com/WarGuyAI/shah-os-framework) | Python demonstration of role permissions, shared task ownership, agent handoffs, approvals, cost caps and audit logs | Open-source demo; 9 tests documented |
+| [Rise to Peace Nonprofit Tools](https://github.com/WarGuyAI/rise-to-peace-nonprofit-tools) | Python tools for CSV validation, normalization and duplicate detection using fictional data | Open-source demo; 12 tests documented |
+| [Active Intelligence](https://www.risetopeace.org/live/) | Public research platform with 20,000+ source-linked records and AI-assisted data workflows | Live platform |
+| [WarGuyAI on Hugging Face](https://huggingface.co/WarGuyAI) | Companion AI and machine-learning portfolio | Profile; public artifacts as published |
 
-### Threat intelligence and data engineering for Rise to Peace
-A global security database with **20,000+ records** and a keyword system that monitors foreign threats and digital extremism. It uses OpenAI APIs to collect, geolocate, classify and corroborate reporting, with source-linked dashboards and a human reviewer on every result.
-`OpenAI API` `SQL` `Geospatial analytics` `Dashboards` `OSINT`
-[See the live monitor](https://www.risetopeace.org/live/)
+The two open-source repositories are deliberately small, inspectable examples. They are not copies of private production systems and do not contain real organizational records.
 
-### Recruitment, onboarding and HR systems
-An AI-assisted pipeline from application to active status: review, offers, e-signature, reminders, onboarding and an audit trail. **75 applications in the first 40 days.** Includes Salesforce HR and fundraising workflows and integrations with Slack, Microsoft Graph and SharePoint. The same design carries over to other organizations.
-`Salesforce` `Microsoft Graph` `SharePoint` `Slack` `WordPress`
+## Selected projects and practical experience
 
-### Digital campaigns and web development
-Websites, plugins and campaign systems for Rise to Peace and other organizations, plus Google Ads campaigns measured with Google Analytics for audience and performance.
-`PHP / WordPress` `JavaScript` `Google Ads` `Google Analytics`
+### JARVIS — Voice-enabled AI operating assistant
 
-### Federal procurement workspace
-A Python, FastAPI, React and SQLite workspace that pulls from SAM.gov and USAspending. It supports AI-assisted screening, award analysis, teaming, pricing and proposal work, and every bid is approved by a person.
-`Python` `FastAPI` `React` `SQLite` `Salesforce`
+Built a macOS assistant with a voice interface, local model integration through Ollama, background workers, authenticated application connections and a Mission Control dashboard. The project explores multi-agent task delegation, memory, research automation and monitoring.
 
-### Client intake for a law practice
-A system for prospective client and attorney inquiries, records, request tracking and follow-up.
+`Next.js` `TypeScript` `Ollama` `OAuth` `macOS` `Agent orchestration`
 
-### Market research agent
-An agent that reads my brokerage data and market sources and writes plain-language summaries of what changed. It is for my own research. It gives no advice, and I do not publish positions or numbers.
+*Private development project; public source not currently available.*
 
-### Government operations and modernization
-Before moving full time into AI, I led operations and systems modernization in a large government program: I made the case for enterprise AI adoption, replaced scattered trackers with a shared platform and dashboards, and applied AI to routine paperwork.
+### Shah OS — Agentic workflow architecture
 
----
+Developed MCP connectors, scheduled agents and dashboards connecting AI assistants with business workflows. Designed shared task ownership, role-based access, human approvals, audit logs and API cost controls. Development included 128 end-to-end test scenarios.
 
-## Skills
+`MCP` `OpenAI API` `Claude` `Python` `REST APIs` `Automation`
 
-| | |
+[Inspect the public framework demonstration](https://github.com/WarGuyAI/shah-os-framework). The public example uses mock tools and is separate from the private implementation.
+
+### Rise to Peace — Data engineering and AI research
+
+Designed and built a research platform with more than 20,000 source-linked records, AI-assisted classification, geolocation, data validation and dashboards. Human reviewers remain responsible for published findings.
+
+`OpenAI API` `SQL` `Data pipelines` `Geospatial analytics` `OSINT`
+
+[Explore the live platform](https://www.risetopeace.org/live/)
+
+### Human capital and employee experience
+
+Built AI-assisted recruitment, screening support, interview coordination, onboarding and records workflows for Rise to Peace. A recruitment pipeline processed approximately 75 applications in 40 days, with people responsible for selection decisions.
+
+`Salesforce` `SharePoint` `Microsoft Graph` `Slack` `Workflow automation`
+
+### Enterprise modernization
+
+Helped a large organization develop a business case for enterprise AI adoption, demonstrate use cases, coordinate technology evaluation and consolidate fragmented reporting into shared dashboards. Worked across leadership, operational teams and acquisition stakeholders to align technology with organizational needs.
+
+`Enterprise AI` `Excel` `SharePoint` `Power BI` `Change management`
+
+### Procurement, client services and business intelligence
+
+Developed practical applications for opportunity research, procurement screening, pipeline management, proposal coordination, client intake, records management and executive reporting. Consequential commercial and client decisions remain with people.
+
+`Python` `FastAPI` `React` `SQLite` `REST APIs` `CRM`
+
+### Responsible AI and digital publishing
+
+Built AI-assisted editorial, source verification, publishing and audience analytics workflows. Use automation to improve consistency and reduce repetitive work, while retaining human editorial review.
+
+`WordPress` `Google Analytics` `Google Ads` `LLMs` `Digital workflows`
+
+## Technology stack
+
+| Area | Tools and capabilities |
 |---|---|
-| **AI engineering** | Generative AI, LLMs, MCP, agent orchestration, tool calling, prompt engineering and evaluation, human oversight, API cost controls. Claude, OpenAI, Gemini, Grok, Copilot |
-| **Software, cloud and security** | Python, FastAPI, React, JavaScript, Node.js, PHP/WordPress, REST APIs, AWS EC2, Git/GitHub, GitHub Actions, CI, automated testing, OAuth 2.0, secrets management |
-| **Data and platforms** | SQL, SQLite, ETL, Power BI, Excel, Salesforce CRM/ATS, Microsoft Graph, SharePoint, Slack |
-| **Strategy and risk** | AI strategy, business cases, roadmaps, Agile/Scrum, Jira, Confluence, UAT, vendor evaluation, change management, AI risk, cyber threats and digital extremism |
+| **AI & agents** | OpenAI, ChatGPT Enterprise, Codex, Claude, Claude Code, Gemini, Grok, Copilot, Hermes Agent, Ollama, ChatGPT Dots; prompt and context engineering, tool calling, agent orchestration |
+| **Integration & automation** | MCP, REST APIs, OAuth, JSON, Google Apps Script, scheduled agents, human-in-the-loop workflows, API cost controls |
+| **Software & cloud** | Python, FastAPI, React, Next.js, TypeScript, JavaScript, PHP, SQL, SQLite, Git, GitHub Actions, AWS EC2, Postman, automated testing |
+| **Enterprise & data** | Salesforce, Microsoft 365, SharePoint, Microsoft Graph, Excel, Power BI, Google Workspace, Notion, Slack, Jira, Confluence |
+| **Digital platforms** | WordPress, Google Analytics, Google Ads, Canva, Descript, SEO and publishing workflows |
 
----
+Also exploring n8n, Composio and TinyFish for integration and automation. My Hugging Face profile is a companion portfolio for AI demonstrations and datasets as I publish them.
 
-## How I think about AI
+I use AI-assisted coding alongside requirements design, implementation, debugging, evaluation and iterative testing.
 
-- Start with the job to be done, then pick the model.
-- Use plain rules where rules work, and AI where judgment is needed.
-- Keep a human on every decision that affects money, people or reputation.
-- Write things down so the next person, or the next agent, can pick them up.
+## Principles
 
----
+- Understand the problem before choosing the model or platform.
+- Prefer predictable rules where they work; use AI where it adds value.
+- Build least-privilege integrations, clear ownership, auditability and cost controls.
+- Keep people in charge of decisions affecting others, money or reputation.
+- Test with representative or synthetic data; document limitations honestly.
+- Keep confidential information and private systems private.
 
-## Background
+## Beyond technology
 
-I founded [Rise to Peace](https://www.risetopeace.org) and lead it. Before that I spent years as an advisor and operator in government and international settings. I have also done advisory, analysis and business development work across energy, real estate, procurement and legal technology. I keep the details of that work private.
+I founded [Rise to Peace](https://www.risetopeace.org/), whose programs have involved 700+ fellows and professionals across 46 countries. My broader background spans executive advisory, international partnerships, business development, public service and organizational leadership. I share selected technical work here rather than a detailed employment history.
 
----
-
-## Writing and open source
-
-- [AI can improve security cooperation. It cannot replace trust.](https://www.risetopeace.org/2026/10/04/ai-can-improve-security-cooperation-it-cannot-replace-trust/shah/)
-- [When AI markets meet cyber risk, global security changes](https://www.risetopeace.org/2026/10/14/when-ai-markets-meet-cyber-risk-global-security-changes/shah/)
-- Reusable pieces of this work for small nonprofits: [rise-to-peace-nonprofit-tools](https://github.com/WarGuyAI/rise-to-peace-nonprofit-tools)
-
----
+I welcome conversations about AI transformation, practical automation, strategic technology partnerships and leadership opportunities.
 
 <div align="center">
 
-Open to conversations about AI adoption, agentic automation and executive roles in AI.
-**[Get in touch](mailto:shah@ahmadshahmohibi.com)** · **[ahmadshahmohibi.com](https://www.ahmadshahmohibi.com)**
+**[Professional website](https://www.ahmadshahmohibi.com/) · [GitHub](https://github.com/WarGuyAI) · [Hugging Face](https://huggingface.co/WarGuyAI) · [LinkedIn](https://www.linkedin.com/in/WarGuy/) · [Contact](mailto:shah@ahmadshahmohibi.com)**
 
 </div>
