@@ -34,6 +34,12 @@ My work sits at the intersection of technology, organizational leadership and co
 
 Start here for code and practical examples.
 
+**[Explore my technical portfolio: architecture, case studies and reproducible tests](./PORTFOLIO.md)**
+
+[![Shah OS tests](https://github.com/WarGuyAI/shah-os-framework/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/WarGuyAI/shah-os-framework/actions/workflows/tests.yml) [![Nonprofit tools tests](https://github.com/WarGuyAI/rise-to-peace-nonprofit-tools/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/WarGuyAI/rise-to-peace-nonprofit-tools/actions/workflows/tests.yml)
+
+Both public demonstration suites have successful CI runs on Python 3.10 and 3.12: [Shah OS](https://github.com/WarGuyAI/shah-os-framework/actions/runs/47465490505) and [Nonprofit Tools](https://github.com/WarGuyAI/rise-to-peace-nonprofit-tools/actions/runs/47464795360).
+
 | Project | What you can inspect | Status |
 |---|---|---|
 | [Shah OS Framework](https://github.com/WarGuyAI/shah-os-framework) | Python demonstration of role permissions, shared task ownership, agent handoffs, approvals, cost caps and audit logs | Open-source demo; 9 tests documented |
