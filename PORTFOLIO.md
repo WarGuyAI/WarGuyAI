@@ -8,12 +8,23 @@ I work across AI adoption, enterprise process modernization, organizational lead
 
 | Project | Evidence | Scope |
 |---|---|---|
+| [Financial Audit & AI Data Pipeline](https://github.com/WarGuyAI/financial-audit-data-pipeline) | [Source](https://github.com/WarGuyAI/financial-audit-data-pipeline/tree/main/src/fadp), [tests](https://github.com/WarGuyAI/financial-audit-data-pipeline/tree/main/tests), [CI](https://github.com/WarGuyAI/financial-audit-data-pipeline/actions) | PySpark/Delta Lake medallion pipeline on synthetic financial data; runs locally, not yet verified on Databricks |
 | [Shah OS Framework](https://github.com/WarGuyAI/shah-os-framework) | [Source code](https://github.com/WarGuyAI/shah-os-framework/tree/main/shah_os_framework), [tests](https://github.com/WarGuyAI/shah-os-framework/tree/main/tests), [successful CI run](https://github.com/WarGuyAI/shah-os-framework/actions/runs/47465490505) | Offline Python demonstration of controlled agent workflows |
 | [Rise to Peace Nonprofit Tools](https://github.com/WarGuyAI/rise-to-peace-nonprofit-tools) | [Source code](https://github.com/WarGuyAI/rise-to-peace-nonprofit-tools/tree/main/nonprofit_tools), [tests](https://github.com/WarGuyAI/rise-to-peace-nonprofit-tools/tree/main/tests), [successful CI run](https://github.com/WarGuyAI/rise-to-peace-nonprofit-tools/actions/runs/47464795360) | Offline CSV validation and duplicate review with synthetic data |
 | [Active Intelligence](https://www.risetopeace.org/live/) | Public research interface | Live source-linked research platform; not an open-source release |
 | [Hugging Face](https://huggingface.co/WarGuyAI) | Companion portfolio | See profile for any published models, datasets or Spaces |
 
 The linked CI runs completed successfully on Python 3.10 and 3.12. They establish that the public demonstration test suites ran, not that a private system has been independently audited or certified.
+
+## Case study 0 — Financial data pipeline (flagship)
+
+**Problem:** Financial records from several sources arrive with duplicates, missing keys, bad amounts and orphaned references, and reports built on them cannot be trusted.
+
+**Design:** Bronze keeps raw data with batch lineage; silver types, validates, deduplicates and MERGEs, sending every rejected row to quarantine with a reason code; gold builds Spark SQL tables for budget variance, aging, reconciliation exceptions and duplicate-payment indicators. A quality gate rejects bad batches, reruns are idempotent, and the data generator plants known defects so tests can check the pipeline finds exactly those.
+
+**Try it:** see the [README](https://github.com/WarGuyAI/financial-audit-data-pipeline#run-it-locally).
+
+**Trade-offs:** About 1,100 synthetic rows; no scale or performance claims. Indicators are review prompts, not findings. Databricks execution, Unity Catalog permissions and the Oracle extraction pattern are written but unverified.
 
 ## Case study 1 — Controlled agent workflows
 
